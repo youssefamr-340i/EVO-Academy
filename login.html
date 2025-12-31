@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evo Academy|login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1 class="logo"><span class="e">E</span>vo <span class="a">A</span>cademy</h1>
+        <div class="linkData">
+            <a href="index.html" class="navdata">Home</a>
+            <a href="#" class="navdata">About Us</a>
+            <a href="courses.html" class="navdata">Courses</a>
+            <a href="login.html" class="login">Log In</a>
+        </div>
+    </div>
+    <div class="main-card">
+        <div class="data-card">
+            <form action="main.php" method="post" onsubmit="return fun(event)">
+                <h1><span>E</span>vo <span>A</span>cademy</h1>
+                <input type="email" name="email" placeholder="Email"><br>
+                <input type="password" id="myPassword" placeholder="Password"><br>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+    <script src="login.js"></script>
+</body>
+
+</html>
